@@ -115,5 +115,4 @@ Each endpoint and edge case is tested:
 
 ## 🎥 Video Walkthrough
 
-📺 [Watch here](https://drive.google.com/file/d/1YNVlRiLzOd5UrGfOKigoZ35G4tYrno9R/view?usp=sharing) <sub>(Replace this with your actual Loom/YouTube link before submission)</sub>
-
+📺 [Watch here](https://drive.google.com/file/d/1YNVlRiLzOd5UrGfOKigoZ35G4tYrno9R/view?usp=sharing)
